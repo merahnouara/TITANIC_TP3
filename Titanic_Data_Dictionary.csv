@@ -1,0 +1,11 @@
+﻿Variable,Description,Data type,Unit / modalities,Possible values / range,Missing values (count and %),Use in this project
+PassengerId,Unique record key,Identifier (integer),ID,1-891,0 (0.0%),Use for duplicate check only; not a predictor.
+Survived,Passenger survival outcome,Binary coded categorical,0 = No; 1 = Yes,0 or 1,0 (0.0%),Target variable.
+Pclass,Ticket class,Ordinal categorical,1 = First; 2 = Second; 3 = Third,"1, 2, 3",0 (0.0%),Main explanatory variable.
+Name,Passenger name,Free text / direct identifier,Text,Names and titles,0 (0.0%),Excluded from analysis for privacy.
+Sex,Recorded sex category,Nominal categorical,female / male,female or male,0 (0.0%),Main explanatory variable.
+Age,Passenger age,Continuous numeric,Years,0.42-80 (source preview),177 (19.9%),Used after median imputation.
+SibSp,Siblings and spouses aboard,Discrete numeric,Number of people,0-8,0 (0.0%),Explanatory variable.
+Parch,Parents and children aboard,Discrete numeric,Number of people,0-6,0 (0.0%),Explanatory variable.
+Ticket,Ticket reference code,Text / quasi-identifier,Code,Alphanumeric codes,0 (0.0%),Excluded from analysis for privacy.
+Fare,Passenger fare,Continuous numeric,British pounds (GBP),0-approximately 512.33,0 (0.0%),Explanatory variable.

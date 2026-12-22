@@ -1,0 +1,45 @@
+DATASET LICENSE AND PROVENANCE NOTE - TITANIC
+
+Selected dataset
+- Name: Titanic Dataset, 891-row training sample
+- Hugging Face publisher/mirror: rapidata-james
+- Dataset card: https://huggingface.co/datasets/rapidata-james/titanic-dataset
+- CSV used by the notebook:
+  https://huggingface.co/datasets/rapidata-james/titanic-dataset/resolve/main/titanic-dataset.csv
+- DOI: https://doi.org/10.57967/hf/10835
+- Revision cited by dataset card: 9c7079d
+
+Declared license on the Hugging Face dataset page
+The page declares Creative Commons Zero v1.0 Universal (CC0 1.0).
+Full license text: https://creativecommons.org/publicdomain/zero/1.0/
+
+Important upstream note
+The Hugging Face dataset card describes this as the standard Kaggle Titanic
+dataset. Kaggle's original competition data page labels the data "Subject to
+Competition Rules". The competition rules state that data may be used for
+non-commercial purposes including academic research and education, while
+redistribution or making competition data available to outside parties is
+restricted.
+
+For this reason:
+1. This project records both the CC0 declaration on the Hugging Face mirror
+   and the upstream Kaggle competition terms.
+2. The raw CSV is NOT included in this public GitHub repository.
+3. The notebook downloads the CSV from the cited Hugging Face source at runtime.
+4. The columns Name and Ticket are dropped before analysis to reduce privacy
+   risks; PassengerId is only used as a record key, not as a predictor.
+5. The data are used only for academic, non-commercial coursework.
+
+This note does not claim that a re-hosted CC0 label automatically removes
+all possible upstream contractual or third-party restrictions. If the
+instructor requires a different interpretation of this source's terms,
+confirm it before redistributing the raw data.
+
+Suggested citation
+James Kennedy (2026). "titanic-dataset", revision 9c7079d.
+Hugging Face Datasets. DOI: 10.57967/hf/10835.
+https://huggingface.co/datasets/rapidata-james/titanic-dataset
+
+Upstream sources
+Kaggle Titanic competition: https://www.kaggle.com/competitions/titanic
+Competition rules: https://www.kaggle.com/competitions/titanic/rules
